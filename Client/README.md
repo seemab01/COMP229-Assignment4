@@ -23,6 +23,7 @@ Build with `npm run build` (output in `dist`). Works on Vercel (`vercel.json`) a
 link to your portfolio site: https://seemab-portfolio-jade.vercel.app/
 GitHub repository link:https://github.com/seemab01/COMP229-Portfolio - Assignment 1
 GitHub repository link:https://github.com/seemab01/COMP229-Portfolio-Backend - Assignment 2
+GitHub repository link:https://github.com/seemab01/COMP229-Assignment3 - Assignment 3
 
 
 Declaration:

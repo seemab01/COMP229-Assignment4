@@ -1,7 +1,6 @@
 import mongoose from "mongoose";
 import config from "./server/config/config.js";
 import app from "./server/express.js";
-import router from "./server/assets-router.js";
 import seed from "./server/seed.js";
 
 mongoose.Promise = global.Promise;
@@ -13,7 +12,6 @@ mongoose
   })
   .catch((err) => console.error("Database connection error:", err.message));
 
-app.use("/src", router);
 app.get("/", (req, res) => {
   res.json({ message: "Welcome to My Portfolio application." });
 });

@@ -9,7 +9,7 @@ const ContactSchema = new mongoose.Schema({
     trim: true,
     match: [/.+\@.+\..+/, "Please fill a valid email address"],
   },
-  contactNumber: { type: String, trim: true },
+  contactNumber: { type: String, required: "Contact number is required", trim: true },
   message: { type: String, trim: true },
   created: { type: Date, default: Date.now },
 });

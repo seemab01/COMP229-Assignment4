@@ -1,4 +1,4 @@
-// My custom logo: a purple hexagon with my initials inside
+// My custom logo: a teal hexagon with my initials inside
 function Logo() {
   return (
     <svg className="logo" viewBox="0 0 100 100">

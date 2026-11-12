@@ -68,7 +68,7 @@ function Messages() {
                 <div key={name}>
                   <label htmlFor={name}>{label}</label>
                   <input id={name} name={name} type={type} value={form[name]} onChange={handleChange}
-                    required={name !== 'contactNumber'} />
+                    required />
                 </div>
               ))}
             </div>
