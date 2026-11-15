@@ -20,7 +20,9 @@ Replace `public/resume.pdf` with your own resume and `public/images/profile.jpg`
 ## Deploy
 Build with `npm run build` (output in `dist`). Works on Vercel (`vercel.json`) and Netlify (`public/_redirects`).
 
-link to your portfolio site: https://seemab-portfolio-jade.vercel.app/
+Live portfolio (Assignment 3 - full stack): https://seemab-portfolio-assignment3.vercel.app/
+Live backend API: https://comp229-assignment3-nzvq.onrender.com/api/projects
+Assignment 1 site: https://seemab-portfolio-jade.vercel.app/
 GitHub repository link:https://github.com/seemab01/COMP229-Portfolio - Assignment 1
 GitHub repository link:https://github.com/seemab01/COMP229-Portfolio-Backend - Assignment 2
 GitHub repository link:https://github.com/seemab01/COMP229-Assignment3 - Assignment 3

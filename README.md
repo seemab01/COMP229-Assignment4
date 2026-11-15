@@ -2,6 +2,10 @@
 
 MERN portfolio: React (Vite) frontend + Express / MongoDB backend with JWT sign in and user roles.
 
+- **Live site:** https://seemab-portfolio-assignment3.vercel.app/
+- **Live API:** https://comp229-assignment3-nzvq.onrender.com (first request can take ~50 seconds while the free server wakes up)
+- **GitHub:** https://github.com/seemab01/COMP229-Assignment3
+
 ## Setup
 1. Create a `.env` file in this folder (copy `.env.example`) and set `MONGO_URI` and `JWT_SECRET`.
 2. Install packages:
