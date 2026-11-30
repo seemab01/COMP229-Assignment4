@@ -13,4 +13,9 @@ export default defineConfig({
       '/auth': { target: 'http://localhost:3000', changeOrigin: true },
     },
   },
+  // Unit testing settings (Vitest)
+  test: {
+    environment: 'jsdom',
+    globals: true,
+  },
 })

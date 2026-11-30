@@ -1,10 +1,25 @@
-# Seemab Qureshi – Full Stack Portfolio (COMP229 Assignment 3)
+# Seemab Qureshi – Full Stack Portfolio (COMP229 Assignment 4)
 
-MERN portfolio: React (Vite) frontend + Express / MongoDB backend with JWT sign in and user roles.
+MERN portfolio: React (Vite) frontend + Express / MongoDB Atlas backend with JWT sign in and user roles.
+Assignment 4 adds testing, performance optimization, cloud deployment and CI/CD.
 
-- **Live site:** https://seemab-portfolio-assignment3.vercel.app/
-- **Live API:** https://comp229-assignment3-nzvq.onrender.com (first request can take ~50 seconds while the free server wakes up)
-- **GitHub:** https://github.com/seemab01/COMP229-Assignment3
+- **Live site:** _(add the new Vercel link here)_
+- **Live API:** _(add the new Render link here)_ (first request can take ~50 seconds while the free server wakes up)
+- **GitHub:** https://github.com/seemab01/COMP229-Assignment4
+
+## Testing (Assignment 4)
+Run these from the `Client` folder:
+
+| Test | Command | File |
+|---|---|---|
+| Unit test (Vitest + React Testing Library) | `npm test` | `src/_tests_/Footer.test.jsx` |
+| E2E test (Cypress), needs `npm run dev` running | `npx cypress run` | `cypress/e2e/portfolio.cy.js` |
+
+## Performance (Assignment 4)
+- Pages are lazy loaded with `React.lazy` + `Suspense` (smaller first download)
+- Images on the Services page use `loading="lazy"`
+- Added a meta description and `robots.txt` (SEO)
+- Darker button color so white text has enough contrast (accessibility)
 
 ## Setup
 1. Create a `.env` file in this folder (copy `.env.example`) and set `MONGO_URI` and `JWT_SECRET`.

@@ -1,23 +1,28 @@
 // App: puts the Navbar, the pages (routes) and the Footer together
+import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Home from './pages/Home'
-import About from './pages/About'
-import Projects from './pages/Projects'
-import Education from './pages/Education'
-import Services from './pages/Services'
-import Contact from './pages/Contact'
-import Messages from './pages/Messages'
-import Signin from './pages/Signin'
-import Signup from './pages/Signup'
 import PrivateRoute from './auth/PrivateRoute'
+
+// Performance: the other pages are lazy loaded. Their code is only
+// downloaded when the visitor opens that page, so the first load is smaller.
+const About = lazy(() => import('./pages/About'))
+const Projects = lazy(() => import('./pages/Projects'))
+const Education = lazy(() => import('./pages/Education'))
+const Services = lazy(() => import('./pages/Services'))
+const Contact = lazy(() => import('./pages/Contact'))
+const Messages = lazy(() => import('./pages/Messages'))
+const Signin = lazy(() => import('./pages/Signin'))
+const Signup = lazy(() => import('./pages/Signup'))
 
 function App() {
   return (
     <div>
       <Navbar />
 
+      <Suspense fallback={<p className="page">Loading...</p>}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -37,6 +42,7 @@ function App() {
           }
         />
       </Routes>
+      </Suspense>
 
       <Footer />
     </div>

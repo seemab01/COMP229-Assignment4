@@ -30,4 +30,18 @@ export default [
       ],
     },
   },
+  // Unit tests (Vitest): allow test, expect, describe, it
+  {
+    files: ['src/_tests_/**/*.{js,jsx}', '**/*.test.{js,jsx}'],
+    languageOptions: {
+      globals: { ...globals.browser, test: 'readonly', expect: 'readonly', describe: 'readonly', it: 'readonly' },
+    },
+  },
+  // E2E tests (Cypress): allow cy, Cypress, describe, it
+  {
+    files: ['cypress/**/*.js'],
+    languageOptions: {
+      globals: { ...globals.browser, cy: 'readonly', Cypress: 'readonly', describe: 'readonly', it: 'readonly', expect: 'readonly' },
+    },
+  },
 ]
