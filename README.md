@@ -3,8 +3,8 @@
 MERN portfolio: React (Vite) frontend + Express / MongoDB Atlas backend with JWT sign in and user roles.
 Assignment 4 adds testing, performance optimization, cloud deployment and CI/CD.
 
-- **Live site:** _(add the new Vercel link here)_
-- **Live API:** _(add the new Render link here)_ (first request can take ~50 seconds while the free server wakes up)
+- **Live site:** https://seemab-portfolio-assignment4.vercel.app/
+- **Live API:** https://comp229-assignment4-242x.onrender.com (first request can take ~50 seconds while the free server wakes up)
 - **GitHub:** https://github.com/seemab01/COMP229-Assignment4
 
 ## Testing (Assignment 4)
