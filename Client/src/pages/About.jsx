@@ -16,6 +16,11 @@ function About() {
             with code. I like working in a team and I am always looking for new
             things to learn.
           </p>
+                    <p>
+            <b>New in Assignment 4:</b> I learned how to test my app with
+            Vitest and Cypress, improve its performance, and deploy it to the
+            cloud with Vercel and Render using CI/CD.
+          </p>
           <a href="/resume.pdf" target="_blank" className="button">
             View my Resume (PDF)
           </a>
